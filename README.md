@@ -10,3 +10,7 @@ Este repositorio contiene mis prácticas para aprender GitHub y prepararme para 
 - Trabajar con ramas.
 - Crear Pull Requests.
 - Usar GitHub Actions.
+
+## Mi primera rama
+
+Estoy practicando branches en GitHub Foundations.
